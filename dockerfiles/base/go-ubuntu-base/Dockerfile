@@ -4,7 +4,7 @@
 ###############################################
 
 # renovate: datasource=docker depName=ubuntu versioning=semver
-ARG UBUNTU_VERSION=26.10
+ARG UBUNTU_VERSION=27.04
 
 ## https://go.dev/dl/
 # renovate: datasource=golang-version depName=golang
