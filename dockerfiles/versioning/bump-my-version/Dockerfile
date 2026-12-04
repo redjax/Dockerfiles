@@ -1,5 +1,5 @@
 # renovate: datasource=docker depName=alpine versioning=semver
-ARG ALPINE_TAG=3.24.4
+ARG ALPINE_TAG=3.25.0
 
 # renovate: datasource=pypi depName=bump-my-version
 ARG BUMP_MY_VERSION=1.8.7
