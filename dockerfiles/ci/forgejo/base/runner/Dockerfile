@@ -10,7 +10,7 @@
 ARG UBUNTU_VERSION=27.04
 
 # renovate: datasource=golang-version depName=go
-ARG GO_VERSION=1.27.4
+ARG GO_VERSION=1.27.5
 
 FROM ubuntu:${UBUNTU_VERSION} AS base
 
