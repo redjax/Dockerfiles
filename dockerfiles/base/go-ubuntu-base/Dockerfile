@@ -8,7 +8,7 @@ ARG UBUNTU_VERSION=27.04
 
 ## https://go.dev/dl/
 # renovate: datasource=golang-version depName=golang
-ARG GOLANG_VERSION=1.27.4
+ARG GOLANG_VERSION=1.27.5
 ## https://github.com/goreleaser/goreleaser/releases
 # renovate: datasource=github-releases depName=goreleaser/goreleaser extractVersion=^v(?<version>.*)$
 ARG GORELEASER_VERSION=2.20.5
