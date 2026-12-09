@@ -14,7 +14,7 @@ ARG GOLANG_VERSION=1.27.5
 ARG GORELEASER_VERSION=2.20.5
 ## https://github.com/golangci/golangci-lint/releases
 # renovate: datasource=github-releases depName=golangci/golangci-lint extractVersion=^v(?<version>.*)$
-ARG GOLANGCI_LINT_VERSION=2.15.0
+ARG GOLANGCI_LINT_VERSION=2.16.0
 ## https://pkg.go.dev/golang.org/x/tools/cmd/goimports
 # renovate: datasource=github-tags depName=golang/tools versioning=semver extractVersion=^v(?<version>.*)$
 ARG GOIMPORTS_VERSION=0.53.0
