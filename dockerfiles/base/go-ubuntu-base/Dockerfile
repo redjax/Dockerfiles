@@ -17,7 +17,7 @@ ARG GORELEASER_VERSION=2.20.5
 ARG GOLANGCI_LINT_VERSION=2.16.0
 ## https://pkg.go.dev/golang.org/x/tools/cmd/goimports
 # renovate: datasource=github-tags depName=golang/tools versioning=semver extractVersion=^v(?<version>.*)$
-ARG GOIMPORTS_VERSION=0.53.0
+ARG GOIMPORTS_VERSION=0.54.0
 
 ## Metadata defaults. Override in scripts/pipelines
 ARG IMAGE_VERSION=dev
