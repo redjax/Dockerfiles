@@ -2,7 +2,7 @@
 ARG ALPINE_TAG=3.25.0
 
 # renovate: datasource=github-releases depName=dependabot/cli extractVersion=^v?(?<version>.*)$
-ARG DEPENDABOT_VERSION=1.98.0
+ARG DEPENDABOT_VERSION=1.99.0
 
 ## Metadata defaults. Override in scripts/pipelines
 ARG IMAGE_VERSION=dev
