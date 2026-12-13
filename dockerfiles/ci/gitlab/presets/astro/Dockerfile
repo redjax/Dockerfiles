@@ -6,7 +6,7 @@
 ARG DOCKER_IMG_VER=29.10.2
 
 # renovate: datasource=pypi depName=bump-my-version
-ARG BUMP_MY_VERSION=1.8.7
+ARG BUMP_MY_VERSION=1.8.8
 
 # renovate: datasource=npm depName=astro versioning=semver
 ARG ASTRO_VERSION=7.5.1

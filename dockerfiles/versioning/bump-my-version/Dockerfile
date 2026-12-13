@@ -2,7 +2,7 @@
 ARG ALPINE_TAG=3.25.0
 
 # renovate: datasource=pypi depName=bump-my-version
-ARG BUMP_MY_VERSION=1.8.7
+ARG BUMP_MY_VERSION=1.8.8
 
 ## Metadata defaults. Override in scripts/pipelines
 ARG IMAGE_VERSION=dev
