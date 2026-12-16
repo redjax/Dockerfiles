@@ -1,5 +1,5 @@
 # renovate: datasource=docker depName=alpine versioning=semver
-ARG ALPINE_TAG=3.25.0
+ARG ALPINE_TAG=3.25.1
 
 # renovate: datasource=github-releases depName=dependabot/cli extractVersion=^v?(?<version>.*)$
 ARG DEPENDABOT_VERSION=1.99.0
