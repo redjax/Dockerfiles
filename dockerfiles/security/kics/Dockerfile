@@ -3,7 +3,7 @@
 ARG KICS_TAG=2.2.3
 ## https://hub.docker.com/_/alpine
 # renovate: datasource=docker depName=alpine versioning=semver
-ARG ALPINE_TAG=3.25.0
+ARG ALPINE_TAG=3.25.1
 
 ## Metadata defaults
 ARG IMAGE_VERSION=dev
