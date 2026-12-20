@@ -4,7 +4,7 @@ ARG IMAGE_VERSION=dev
 ARG IMAGE_CREATED
 ARG IMAGE_SOURCE="local-build"
 
-FROM texlive/texlive:latest-small@sha256:dd30c2977f168e94f6b20b56360522349e247aef0f584425a01a0979e0bd38ea
+FROM texlive/texlive:latest-small@sha256:928a50af54860e9b1d16e60baaff96d3ad8249bccdf8af1bbf3bf86b5472649e
 
 ARG IMAGE_VERSION
 ARG IMAGE_CREATED
