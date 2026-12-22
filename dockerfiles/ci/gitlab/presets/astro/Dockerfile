@@ -9,7 +9,7 @@ ARG DOCKER_IMG_VER=29.10.2
 ARG BUMP_MY_VERSION=1.8.8
 
 # renovate: datasource=npm depName=astro versioning=semver
-ARG ASTRO_VERSION=7.5.2
+ARG ASTRO_VERSION=7.5.3
 
 ## Metadata defaults. Override in scripts/pipelines
 ARG IMAGE_VERSION=dev
