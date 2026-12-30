@@ -40,7 +40,7 @@ permissions:
 
 jobs:
   renovate:
-    uses: redjax/pipelinetemplates/.github/workflows/renovate.yml@f45b68aee89009bbd89ecb568afee2c833549f22 # main
+    uses: redjax/pipelinetemplates/.github/workflows/renovate.yml@8655313e2ec233ecae56401126464764b0fef13d # main
     with:
       mode: >-
         ${{ github.event_name == 'schedule'
