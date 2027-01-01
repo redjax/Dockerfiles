@@ -91,7 +91,7 @@ jobs:
       contents: read
       security-events: write
 
-    uses: redjax/PipelineTemplates/.github/workflows/security-scans.yml@b2208509cd58ff1776feda53a5f29a17b3d66f87 # main
+    uses: redjax/PipelineTemplates/.github/workflows/security-scans.yml@fbaab810ee4de75d7ec3deccd4b2da90a166c507 # main
     with:
       ## Scheduled scans run Trivy, OSV-Scanner, and TruffleHog.
       #  Manual runs use the workflow_dispatch boolean inputs.
